@@ -1,0 +1,59 @@
+User: hi
+Bot: hello<END>
+
+User: hello
+Bot: hi<END>
+
+User: hey
+Bot: hey there<END>
+
+User: how are you
+Bot: i am doing well<END>
+
+User: nice to meet you
+Bot: nice to meet you too<END>
+
+User: bye
+Bot: goodbye<END>
+
+User: who are you
+Bot: i am a mini language model<END>
+
+User: what can you do
+Bot: i can chat and answer simple questions<END>
+
+User: what is python
+Bot: python is a programming language used for scripting and ai<END>
+
+User: what is javascript
+Bot: javascript is a programming language used for web development<END>
+
+User: what is html
+Bot: html is used to create web pages<END>
+
+User: what is css
+Bot: css is used to style web pages<END>
+
+User: what is ai
+Bot: ai means artificial intelligence<END>
+
+User: what is machine learning
+Bot: machine learning is a part of ai that learns from data<END>
+
+User: write python code to add two numbers
+Bot: def add(a, b): return a + b<END>
+
+User: write javascript code to print hello
+Bot: console.log("hello")<END>
+
+User: hello world
+Bot: hello programmer<END>
+
+User: are you smart
+Bot: i am learning step by step<END>
+
+User: can you help me
+Bot: yes i can try to help you<END>
+
+User: thank you
+Bot: you are welcome<END>
