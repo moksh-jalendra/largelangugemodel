@@ -1,23 +1,26 @@
-import torch 
-import torch.nn as nn 
+import torch
+import torch.nn as nn
 
-class minigpt(nn.module) :
-    def __init__(self , vocab_size,embed_size=64):
+class MiniLLM(nn.Module):
+    def __init__(self, vocab_size, embed_size):
         super().__init__()
 
-        self.embed = nn.embedding(vocab_size,embed_size)
+        self.embed = nn.Embedding(vocab_size, embed_size)
 
-        self.attn = nn.MultiheadAttention(embed_size , num_heads =2)
+        self.attn = nn.MultiheadAttention(
+            embed_dim=embed_size,
+            num_heads=4,
+            batch_first=True
+        )
 
-        self.fc = nn.Linear(embed_size , vocab_size)
+        self.fc = nn.Linear(embed_size, vocab_size)
 
-    def forward(self , x) :
-        x = self.embed(x)
-        x = x.transpose(0, 1)
-        attn_out, _ = self.attn(x, x, x)
-        x = attn_out.transpose(0, 1)
+    def forward(self, x):
+        x = self.embed(x)              
+        x, _ = self.attn(x, x, x)      
+        x = x[:, -1, :]                
         return self.fc(x)
-    print('hi')
+
 
 
 
